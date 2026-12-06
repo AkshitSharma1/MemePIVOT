@@ -14,6 +14,7 @@
   <a href="https://aclanthology.org/2026.findings-emnlp.1329/"><img src="https://img.shields.io/badge/EMNLP_2026-2563eb?style=flat-square" alt="Paper: EMNLP 2026"></a>
   <a href="https://arxiv.org/pdf/2609.26907"><img src="https://img.shields.io/badge/PDF-arXiv%3A2609.26907-b31b1b?style=flat-square" alt="PDF on arXiv"></a>
   <a href="#memecf-dataset"><img src="https://img.shields.io/badge/Dataset-MemeCF-0f766e?style=flat-square" alt="MemeCF dataset"></a>
+  <a href="https://huggingface.co/datasets/AkshitSharma/MemeCF"><img src="https://img.shields.io/badge/Hugging_Face-MemeCF-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=000" alt="MemeCF on Hugging Face"></a>
   <a href="#citation"><img src="https://img.shields.io/badge/Cite-BibTeX-475569?style=flat-square" alt="Citation: BibTeX"></a>
   <a href="https://github.com/AkshitSharma1/MemePIVOT/stargazers"><img src="https://img.shields.io/github/stars/AkshitSharma1/MemePIVOT?style=flat-square&amp;color=eab308" alt="GitHub stars"></a>
 </p>
@@ -22,9 +23,17 @@
 
 **Official repository** for our paper, "[*Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification*](https://aclanthology.org/2026.findings-emnlp.1329/)" (**MemePIVOT**), accepted to **EMNLP 2026 (Findings)**.
 
-**MemePIVOT** combines local word–patch alignment, global CLIP context and evidential fusion for harm, hate and sarcasm classification. **MemeCF** contains 9,895 examples with cue-focused counterfactual annotations.
+**MemePIVOT** combines local word–patch alignment, global CLIP context and evidential fusion for harm, hate and sarcasm classification.
 
 ## MemeCF dataset
+
+**Pivotal Cues and Counterfactual Reasoning for Multimodal Understanding**
+
+**MemeCF** contains **9,895 annotated meme records** spanning **harm, hate and sarcasm**, with pivotal cues, proposed minimal label-flipping edits and supporting rationales. It supports research on **multimodal understanding, content safety and counterfactual reasoning**.
+
+- **Multimodal safety:** study how small image and text cues affect harmful or hateful meaning.
+- **VLM evaluation:** study classification, cue identification and explanations grounded in memes.
+- **Counterfactual reasoning:** identify small edits intended to reverse a meme's label.
 
 | Task | Train | Val | Test | Total | Download |
 |:--|--:|--:|--:|--:|:--|
