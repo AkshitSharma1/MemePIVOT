@@ -50,4 +50,4 @@ Alternatively, the complete **MemeCF** dataset can be downloaded from [Hugging F
 
 ## License
 
-This work, encompassing **MemePIVOT** and the **MemeCF** dataset, is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+This work, encompassing **MemePIVOT** and the **MemeCF** dataset, is licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/).
