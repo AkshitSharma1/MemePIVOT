@@ -25,6 +25,72 @@
 
 **MemePIVOT** combines local word–patch alignment, global CLIP context and evidential fusion for harm, hate and sarcasm classification.
 
+<br>
+
+## MemePIVOT Code
+
+We provide the MemePIVOT code and benchmark checkpoints to reproduce the results reported in the paper. Run the commands below from the repository root. Replace `harm` with `hate`, `sarcasm`, `harmeme`, or `pridemm` for the other benchmarks.
+
+1. **Install the dependencies** for the CUDA 12.1 environment used in our experiments
+
+   ```bash
+   python -m pip install -r code/requirements.txt
+   ```
+
+2. **Precompute and store the embeddings-**
+
+   ```bash
+   python code/precompute.py --dataset harm --csv /path/to/dataset.csv \
+     --images /path/to/images --output /path/to/embeddings.pt --split all --device cuda
+   ```
+
+3. Download the checkpoint for your benchmark and run the following command to evaluate it
+
+   ```bash
+   python code/evaluate.py --dataset harm --checkpoint /path/to/checkpoint.ckpt \
+     --csv /path/to/dataset.csv --features /path/to/embeddings.pt --split test
+   ```
+
+   **Alternatively, to train from scratch- use the below command**
+
+   ```bash
+   python code/evaluate.py --train --dataset harm --csv /path/to/dataset.csv \
+     --features /path/to/embeddings.pt --output-dir /path/to/training_run --device cuda
+   ```
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="480" align="left">Benchmark</th>
+      <th width="480" align="center">Checkpoint</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MemeCF-Harm</td>
+      <td align="center">Coming Soon</td>
+    </tr>
+    <tr>
+      <td>MemeCF-Hate</td>
+      <td align="center">Coming Soon</td>
+    </tr>
+    <tr>
+      <td>MemeCF-Sarcasm</td>
+      <td align="center">Coming Soon</td>
+    </tr>
+    <tr>
+      <td>HarMeme</td>
+      <td align="center">Coming Soon</td>
+    </tr>
+    <tr>
+      <td>PrideMM</td>
+      <td align="center">Coming Soon</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
 ## MemeCF dataset
 
 **Pivotal Cues and Counterfactual Reasoning for Multimodal Understanding**
